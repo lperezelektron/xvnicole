@@ -1,0 +1,115 @@
+{
+  "event": {
+    "type": "xv",
+    "heroName": "Nicole Ontiveros",
+    "tagline": "MIS XV AÑOS",
+    "quote": "\"Hay momentos inolvidables que se atesoran en el corazón para siempre; por esa razón, quiero que compartas conmigo este día tan especial.\"",
+    "message": "Con la bendición de Dios y el amor de mis padres, te invito a celebrar con alegría este momento tan especial: MIS XV AÑOS",
+    "dateTime": "2026-06-06T17:00:00",
+    "timezone": "America/Mexico_City",
+    "heroImage": "assets/quinceanera.jpg",
+    "heroImage2": "assets/quinceanera-2.jpg"
+  },
+  "design": {
+    "primaryColor": "#1B3A6B",
+    "secondaryColor": "#F0F4FA",
+    "accentColor": "#B8A9D9"
+  },
+  "audio": {
+    "enabled": true,
+    "file": "assets/Moonlight.mp3",
+    "autoPlayOnOpen": true
+  },
+  "sections": {
+    "countdown": true,
+    "locations": true,
+    "timeline": true,
+    "gallery": true,
+    "parents": true,
+    "sponsors": true,
+    "dresscode": false,
+    "giftRegistry": false,
+    "rsvp": true
+  },
+  "parents": {
+    "title": "Mis padres",
+    "lines": [
+      "Mayra Paola Ontiveros",
+      "Julio Eduardo Jiménez"
+    ]
+  },
+  "sponsors": {
+    "title": "Mis Padrinos",
+    "items": [
+      {
+        "names": [
+          "Laura Alejandra Gutiérrez Gómez",
+          "Iván López Alba"
+        ]
+      }
+    ]
+  },
+  "dresscode": {
+    "enabled": false
+  },
+  "timeline": {
+    "title": "Itinerario",
+    "items": [
+      { "time": "5:00 PM",  "title": "MISA",       "icon": "⛪"  },
+      { "time": "6:30 PM",  "title": "RECEPCIÓN",  "icon": "🌸"  },
+      { "time": "7:15 PM",  "title": "ENTRADA",    "icon": "👑"  },
+      { "time": "7:30 PM",  "title": "CENA",       "icon": "🍽️" },
+      { "time": "8:45 PM",  "title": "VALS",       "icon": "💃"  },
+      { "time": "8:45 PM",  "title": "BRINDIS",    "icon": "🥂"  },
+      { "time": "8:45 PM",  "title": "PASTEL",     "icon": "🎂"  },
+      { "time": "9:30 PM",  "title": "BAILE",      "icon": "🎶"  },
+      { "time": "1:00 AM",  "title": "DESPEDIDA",  "icon": "✨"  }
+    ]
+  },
+  "locations": [
+    {
+      "id": "misa",
+      "label": "MISA",
+      "name": "Templo San Judas Tadeo",
+      "addressLine1": "Av. Roma s/n esq. Venecia",
+      "addressLine2": "Col. Andrade · 5:00 PM",
+      "googleMapsUrl": "https://maps.app.goo.gl/g2CAev9QfuzD63P36",
+      "icon": "⛪"
+    },
+    {
+      "id": "recepcion",
+      "label": "RECEPCIÓN",
+      "name": "Quinta San Juan",
+      "addressLine1": "Calle del Avío #113",
+      "addressLine2": "Col. San Jerónimo 2da Sección · 6:30 PM",
+      "googleMapsUrl": "https://maps.app.goo.gl/Gb8irkfBwYA4Qb8P8",
+      "icon": "👸🏻"
+    }
+  ],
+  "giftRegistry": {
+    "enabled": false
+  },
+  "rsvp": {
+    "enabled": true,
+    "title": "CONFIRMAR ASISTENCIA",
+    "buttonLabel": "Confirmar aquí",
+    "routing": {
+      "mama": {
+        "label": "Mayra (mamá)",
+        "phone": "524774339993"
+      },
+      "papa": {
+        "label": "Julio (papá)",
+        "phone": "524777341270"
+      },
+      "quinceanera": {
+        "label": "Nicole",
+        "phone": "524776200131"
+      }
+    }
+  },
+  "thankYou": {
+    "kicker": "ESPERAMOS CONTAR CON SU PRESENCIA",
+    "signature": "Muchas Gracias!"
+  }
+}

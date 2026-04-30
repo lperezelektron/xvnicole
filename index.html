@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mis XV Años</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Great+Vibes&family=Raleway:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== SOBRE / INTRO ===== -->
+  <div id="envelope-wrapper">
+    <div class="envelope-scene">
+      <div class="env-floral env-floral--top"></div>
+      <div class="env-card">
+        <div class="env-crown">♛</div>
+        <p class="env-pre">Te invitamos a celebrar</p>
+        <h1 class="env-title" id="envTitle">Mis XV Años</h1>
+        <p class="env-name" id="envName">Adriana López</p>
+        <button class="env-btn" id="envBtn">
+          <span>Abrir invitación</span>
+          <i class="fas fa-envelope-open"></i>
+        </button>
+      </div>
+      <div class="env-floral env-floral--bottom"></div>
+    </div>
+  </div>
+
+  <!-- ===== CONTENIDO PRINCIPAL ===== -->
+  <div id="main-content">
+
+    <!-- HERO -->
+    <section class="hero-section" data-section="hero">
+      <div class="hero-photo-wrap">
+        <img id="heroImage" src="assets/quinceanera.jpg" alt="Quinceañera" class="hero-photo">
+        <div class="hero-photo-overlay"></div>
+      </div>
+
+      <div class="floral-divider"></div>
+
+      <div class="hero-text" data-aos="fade-up">
+        <blockquote class="hero-quote" id="heroQuote"></blockquote>
+        <div class="hero-crown">♛</div>
+        <p class="hero-tagline" id="heroTagline">MIS XV AÑOS</p>
+        <h1 class="hero-name" id="heroName">Nicole Ontiveros</h1>
+      </div>
+
+      <!-- Reproductor de música -->
+      <div class="player-wrap" data-aos="fade-up" data-aos-delay="80">
+        <div class="player">
+          <button class="player-btn" id="btnPrev"><i class="fas fa-step-backward"></i></button>
+          <button class="player-btn" id="btnRewind"><i class="fas fa-backward"></i></button>
+          <button class="player-btn player-btn--main" id="btnPlay"><i class="fas fa-play"></i></button>
+          <button class="player-btn" id="btnForward"><i class="fas fa-forward"></i></button>
+          <button class="player-btn" id="btnNext"><i class="fas fa-step-forward"></i></button>
+        </div>
+      </div>
+
+      <!-- Mensaje -->
+      <div class="hero-message-wrap" data-aos="fade-up" data-aos-delay="120">
+        <p class="hero-message" id="heroMessage"></p>
+      </div>
+
+      <!-- Fecha -->
+      <div class="fecha-wrap" data-aos="fade-up" data-aos-delay="160">
+        <p class="fecha-month" id="fechaMonth">SEPTIEMBRE</p>
+        <div class="fecha-row">
+          <span class="fecha-weekday" id="fechaWeekday">SÁBADO</span>
+          <span class="fecha-day" id="fechaDay">27</span>
+          <span class="fecha-year" id="fechaYear">2025</span>
+        </div>
+      </div>
+
+      <!-- Countdown -->
+      <div class="countdown-wrap" data-section="countdown" id="countdownWrap" data-aos="fade-up" data-aos-delay="200">
+        <p class="countdown-label">FALTAN</p>
+        <div class="countdown-grid">
+          <div class="cd-cell"><span id="days">--</span><small>Días</small></div>
+          <div class="cd-sep">:</div>
+          <div class="cd-cell"><span id="hours">--</span><small>Horas</small></div>
+          <div class="cd-sep">:</div>
+          <div class="cd-cell"><span id="minutes">--</span><small>Min</small></div>
+          <div class="cd-sep">:</div>
+          <div class="cd-cell"><span id="seconds">--</span><small>Seg</small></div>
+        </div>
+      </div>
+
+      <div class="floral-divider"></div>
+    </section>
+
+    <!-- PADRES -->
+    <section class="parents-section" data-section="parents" data-aos="fade-up">
+      <h2 class="section-title" id="parentsTitle">Mis padres</h2>
+      <div class="parents-names" id="parentsNames"></div>
+    </section>
+
+    <!-- PADRINOS -->
+    <section class="sponsors-section" data-section="sponsors" data-aos="fade-up">
+      <h2 class="section-title" id="sponsorsTitle">Nuestros Padrinos</h2>
+      <div id="sponsorsContainer"></div>
+    </section>
+
+    <!-- GALERÍA COLLAGE -->
+    <section class="collage-section" data-section="gallery" data-aos="fade-up">
+      <div class="collage-grid">
+        <div class="collage-item collage-item--tall">
+          <img src="assets/quinceanera-6.jpg" alt="Foto 1">
+        </div>
+        <div class="collage-item collage-item--stack">
+          <img src="assets/quinceanera-4.jpg" alt="Foto 2">
+          <img src="assets/quinceanera-5.jpg" alt="Foto 3">
+        </div>
+      </div>
+    </section>
+
+    <div class="floral-divider" data-aos="fade-in"></div>
+
+    <!-- UBICACIONES -->
+    <section class="locations-section" data-section="locations">
+      <div class="locations-inner" id="locationsContainer"></div>
+    </section>
+
+    <div class="floral-divider" data-aos="fade-in"></div>
+
+    <!-- ITINERARIO -->
+    <section class="timeline-section" data-section="timeline">
+      <h2 class="timeline-heading" id="timelineTitle" data-aos="fade-up">Itinerario</h2>
+      <div class="timeline-vline" id="timelineContainer"></div>
+    </section>
+
+    <!-- FOTO EXTRA -->
+    <section class="hero2-section" data-aos="fade-up">
+      <img id="heroImage2" src="assets/quinceanera-3.jpg" alt="Quinceañera" class="hero2-photo">
+    </section>
+
+    <!-- CÓDIGO DE VESTIMENTA -->
+    <section class="dresscode-section" data-section="dresscode" data-aos="fade-up">
+      <h2 class="section-title" id="dresscodeTitle">CÓDIGO DE VESTIMENTA</h2>
+      <p class="dresscode-type" id="dresscodeType">Formal</p>
+      <div class="dresscode-icons">
+        <div class="dresscode-icon"><i class="fas fa-user-tie dresscode-svg"></i></div>
+        <div class="dresscode-icon"><i class="fas fa-female dresscode-svg dresscode-svg--female"></i></div>
+      </div>
+      <p class="dresscode-desc" id="dresscodeDesc"></p>
+    </section>
+
+    <!-- SUGERENCIA DE REGALOS -->
+    <section class="regalos-section" data-section="giftRegistry" data-aos="fade-up">
+      <h2 class="section-title" id="giftTitle">SUGERENCIA DE REGALOS</h2>
+      <p class="regalos-msg" id="giftMessage"></p>
+      <div id="giftTransfer" class="gift-transfer"></div>
+      <div id="giftItems" class="gift-items"></div>
+    </section>
+
+    <!-- RSVP -->
+    <section class="rsvp-section" data-section="rsvp" data-aos="fade-up">
+      <h2 class="section-title" id="rsvpTitle">CONFIRMAR ASISTENCIA</h2>
+
+      <!-- Bloque personalizado por invitado -->
+      <div class="guest-card" id="guestCard">
+        <p class="guest-familia" id="guestFamilia" style="display:none"></p>
+        <ul class="guest-members" id="guestMembers" style="display:none"></ul>
+        <p class="guest-pases" id="guestPases" style="display:none"></p>
+      </div>
+
+      <!-- Contadores -->
+      <div class="counters-wrap">
+
+        <!-- Adultos -->
+        <div class="counter-row" id="adultCounterWrapper">
+          <span class="counter-label">Adultos</span>
+          <div class="counter">
+            <button type="button" class="counter-btn" id="adultMinus">−</button>
+            <span class="counter-val" id="adultCount">0</span>
+            <button type="button" class="counter-btn" id="adultPlus">+</button>
+          </div>
+        </div>
+
+        <!-- Niños (se oculta si maxChildren = 0) -->
+        <div class="counter-row" id="childCounterWrapper">
+          <span class="counter-label">Niños</span>
+          <div class="counter">
+            <button type="button" class="counter-btn" id="childMinus">−</button>
+            <span class="counter-val" id="childCount">0</span>
+            <button type="button" class="counter-btn" id="childPlus">+</button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Mensaje de error -->
+      <p class="rsvp-error" id="rsvpError" style="display:none"></p>
+
+      <button class="rsvp-btn" id="btnConfirm">Confirmar aquí</button>
+    </section>
+
+    <!-- THANK YOU -->
+    <section class="thankyou-section" data-aos="fade-up">
+      <div class="floral-divider"></div>
+      <p class="thankyou-kicker" id="thankYouKicker">ESPERAMOS CONTAR CON SU PRESENCIA</p>
+      <h2 class="thankyou-signature" id="thankYouSignature">Muchas Gracias!</h2>
+    </section>
+
+  </div><!-- /main-content -->
+
+  <audio id="music" loop preload="auto">
+    <source id="musicSource" src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="invitados.js"></script>
+  <script src="script.js"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+</body>
+</html>
