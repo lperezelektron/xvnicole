@@ -138,7 +138,8 @@ window.INVITADOS = {
   "39": { familia:"Camila Marisol",      miembros:["Camila Marisol"],      adultos:1, ninos:0, tipo:"quinceanera" },
 
   // ── OTROS ────────────────────────────────────────────
-  "40": { familia:"Brenda María Martínez", miembros:["Brenda María Martínez"], adultos:1, ninos:0, tipo:"mama" }
+  "40": { familia:"Brenda María Martínez", miembros:["Brenda María Martínez"], adultos:1, ninos:0, tipo:"mama" },
+  "41": { familia:"Jorgue Ramírez", adultos: 1, ninos: 0, tipo:"mama" }
 
 };
 
